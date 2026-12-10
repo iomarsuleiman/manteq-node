@@ -1,0 +1,75 @@
+{
+  "name": "@manteq/sdk",
+  "version": "0.6.0",
+  "description": "Official server-side TypeScript SDK for Manteq payments, subscriptions, and entitlements.",
+  "license": "MIT",
+  "homepage": "https://manteq.wareed.io/docs/cli-sdks",
+  "keywords": ["manteq", "wareed", "payments", "egypt", "egp", "subscriptions", "webhooks"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./webhooks": {
+      "types": "./dist/webhooks.d.ts",
+      "import": "./dist/webhooks.js"
+    },
+    "./fetch": {
+      "types": "./dist/adapters/fetch.d.ts",
+      "import": "./dist/adapters/fetch.js"
+    },
+    "./next": {
+      "types": "./dist/adapters/next.d.ts",
+      "import": "./dist/adapters/next.js"
+    },
+    "./hono": {
+      "types": "./dist/adapters/hono.d.ts",
+      "import": "./dist/adapters/hono.js"
+    },
+    "./express": {
+      "types": "./dist/adapters/express.d.ts",
+      "import": "./dist/adapters/express.js"
+    },
+    "./fastify": {
+      "types": "./dist/adapters/fastify.d.ts",
+      "import": "./dist/adapters/fastify.js"
+    },
+    "./convex": {
+      "types": "./dist/adapters/convex.d.ts",
+      "import": "./dist/adapters/convex.js"
+    },
+    "./billing": {
+      "types": "./dist/billing.d.ts",
+      "import": "./dist/billing.js"
+    },
+    "./auth-events": {
+      "types": "./dist/adapters/auth-events.d.ts",
+      "import": "./dist/adapters/auth-events.js"
+    },
+    "./auth": {
+      "types": "./dist/adapters/auth.d.ts",
+      "import": "./dist/adapters/auth.js"
+    },
+    "./supabase": {
+      "types": "./dist/adapters/supabase.d.ts",
+      "import": "./dist/adapters/supabase.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "sql"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "tsc -p tsconfig.json"
+  }
+}
